@@ -1,4 +1,4 @@
-# GB Employment (2011-2014)
+# GB Employment Trend (2011-2014)
 
 ## Overview
 This project explores employment changes across selected UK cities and industries between 2011 and 2014. Using employment data from the EMSI Excel dataset and an interactive Tableau dashboard, the analysis examines where employment increased or declined, which industries experienced the greatest changes, and how employment levels varied across cities.
